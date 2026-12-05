@@ -1,0 +1,18 @@
+{
+  "servers": {
+    "kubernetes": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/Users/manojk/Library/CloudStorage/OneDrive-HewlettPackardEnterprise/github/kube-mcp",
+        "run",
+        "python",
+        "server.py"
+      ],
+      "env": {
+        "KUBECONFIG": "/Users/manojk/.kube/config"
+      }
+    }
+  }
+}
